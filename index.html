@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshi Chaudhari | Portfolio</title>
+    <!-- Modern Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="light">
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Himanshi.</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container fade-in">
+            <div class="profile-img-container">
+                <img src="profile.png" alt="Himanshi Chaudhari" class="profile-img">
+            </div>
+            <h1>Hi, I'm <span class="title-accent">Himanshi Chaudhari</span></h1>
+            <p>Aspiring <strong>Data Scientist & Software Developer</strong></p>
+            <p class="tagline">"Turning data into insights and ideas into impactful solutions."</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="CV_Himanshi.doc" class="btn btn-secondary" target="_blank" download>Download Resume</a>
+                <a href="Specialized_CV.png" class="btn btn-secondary" target="_blank" download>Specialized CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title fade-in">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <p>I am a <strong>B.Tech CSE student at Lovely Professional University</strong> with a passion for
+                        solving complex problems through data and code.</p>
+                    <p>My journey in tech is driven by a strong foundation in <strong>Data Structures &
+                            Algorithms</strong> and a keen interest in <strong>Data Science</strong>. I thrive on
+                        building real-world solutions that make a difference.</p>
+                    <p>I believe in continuous learning and am always looking for opportunities to grow as a
+                        professional in the ever-evolving tech landscape.</p>
+                </div>
+                <div class="about-stats glass fade-in" style="padding: 2rem; border-radius: 20px;">
+                    <div style="margin-bottom: 1rem;"><strong>Current Focus:</strong> Data Science & Software
+                        Engineering</div>
+                    <div style="margin-bottom: 1rem;"><strong>CGPA:</strong> 7.7 (LPU)</div>
+                    <div style="margin-bottom: 1rem;"><strong>Passionate about:</strong> Building impactful tools</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-category glass fade-in">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">C++</span>
+                        <span class="skill-item">C</span>
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">Python</span>
+                    </div>
+                </div>
+                <!-- Web -->
+                <div class="skill-category glass fade-in">
+                    <h3><i class="fas fa-globe"></i> Web Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">HTML5</span>
+                        <span class="skill-item">CSS3</span>
+                        <span class="skill-item">JavaScript</span>
+                    </div>
+                </div>
+                <!-- Tools -->
+                <div class="skill-category glass fade-in">
+                    <h3><i class="fas fa-tools"></i> Tools & Databases</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Power BI</span>
+                        <span class="skill-item">Excel</span>
+                        <span class="skill-item">Git & GitHub</span>
+                        <span class="skill-item">MySQL</span>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-category glass fade-in">
+                    <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Problem Solving</span>
+                        <span class="skill-item">Collaboration</span>
+                        <span class="skill-item">Time Management</span>
+                        <span class="skill-item">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">My Projects</h2>
+
+            <div class="filter-tabs fade-in">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="data">Data Analysis</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Job Portal -->
+                <div class="project-card glass fade-in" data-category="development">
+                    <div class="project-img">
+                        <img src="job_portal.png" alt="Job Portal Project">
+                    </div>
+                    <div class="project-info">
+                        <h4>Job Portal Website</h4>
+                        <div class="project-desc">
+                            <span class="label">Problem</span>
+                            <p>Manual job application processes are fragmented and difficult to track.</p>
+                            <span class="label">Solution</span>
+                            <p>Developed a comprehensive Job Portal with features for recruiters and job seekers,
+                                including profile management and application tracking.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/HimanshiChaudhari" target="_blank" title="GitHub Source"><i
+                                    class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Crime Data Analysis -->
+                <div class="project-card glass fade-in" data-category="data">
+                    <div class="project-img">
+                        <img src="crime_analysis.png" alt="Crime Data Analysis">
+                    </div>
+                    <div class="project-info">
+                        <h4>Crime Data Analysis</h4>
+                        <div class="project-desc">
+                            <span class="label">Problem</span>
+                            <p>Raw crime data is unstructured and difficult to interpret for decision-making.</p>
+                            <span class="label">Solution</span>
+                            <p>Cleaned and analyzed data using Python, identified crime hotspots and trends, and applied
+                                K-Means clustering (85% accuracy).</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">Scikit-Learn</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/HimanshiChaudhari" target="_blank" title="GitHub Source"><i
+                                    class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Disney+ Dashboard -->
+                <div class="project-card glass fade-in" data-category="data">
+                    <div class="project-img">
+                        <img src="disney_dashboard.png" alt="Disney+ Dashboard">
+                    </div>
+                    <div class="project-info">
+                        <h4>Disney+ Dashboard</h4>
+                        <div class="project-desc">
+                            <span class="label">Problem</span>
+                            <p>Large streaming datasets are hard to analyze manually.</p>
+                            <span class="label">Solution</span>
+                            <p>Created an interactive Power BI dashboard with KPIs, filters, and visual insights to
+                                understand content trends.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Power BI</span>
+
+
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/HimanshiChaudhari" target="_blank" title="GitHub Source"><i
+                                    class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Education -->
+                <div class="fade-in">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item glass">
+                            <h4>B.Tech CSE</h4>
+                            <p>Lovely Professional University</p>
+                            <p><strong>CGPA: 7.7</strong></p>
+                        </div>
+                        <div class="timeline-item glass">
+                            <h4>Intermediate</h4>
+                            <p>Takshila Academy</p>
+                            <p><strong>Percentage: 85%</strong></p>
+                        </div>
+                        <div class="timeline-item glass">
+                            <h4>Matriculation</h4>
+                            <p>Takshila Academy</p>
+                            <p><strong>Percentage: 84%</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="fade-in" id="certifications">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Certifications</h2>
+                    <div class="timeline">
+                        <div class="timeline-item glass"
+                            style="display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
+                            <img src="forage_cert.png.png" alt="Forage Certificate"
+                                style="width: 150px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                            <div>
+                                <h4>Data Science Analyst</h4>
+                                <p>British Airways - The Forage</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item glass"
+                            style="display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
+                            <img src="infosys_cert.png.png" alt="Infosys Certificate"
+                                style="width: 150px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                            <div>
+                                <h4>Generative AI</h4>
+                                <p>Infosys Springboard</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item glass"
+                            style="display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap;">
+                            <img src="google_cert.png.png" alt="Google Certificate"
+                                style="width: 150px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                            <div>
+                                <h4>Google Bits and Bytes</h4>
+                                <p>Google</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <div class="contact-item glass" style="padding: 1.5rem; border-radius: 20px;">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <p style="font-size: 0.9rem; color: #64748b;">Email</p>
+                            <p><strong>himanshi.12349@gmail.com</strong></p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass" style="padding: 1.5rem; border-radius: 20px;">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <p style="font-size: 0.9rem; color: #64748b;">Phone</p>
+                            <p><strong>+91 6386866152</strong></p>
+                        </div>
+                    </div>
+                    <div class="contact-item glass" style="padding: 1.5rem; border-radius: 20px;">
+                        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div>
+                            <p style="font-size: 0.9rem; color: #64748b;">LinkedIn</p>
+                            <p><strong><a href="https://www.linkedin.com/in/himanshiii/" target="_blank"
+                                        style="color: inherit; text-decoration: none;">linkedin.com/in/himanshiii</a></strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/himanshiii/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/HimanshiChaudhari" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Himanshi Chaudhari. Built with passion and code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
